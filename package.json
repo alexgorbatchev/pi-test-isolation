@@ -1,0 +1,43 @@
+{
+  "name": "@alexgorbatchev/pi-test-isolation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated home, cache, and process lifecycle for Pi extension tests.",
+  "license": "MIT",
+  "author": "Alex Gorbatchev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexgorbatchev/pi-test-isolation.git"
+  },
+  "bin": {
+    "pi-test-isolation": "src/cli.ts"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": [
+    "linux",
+    "darwin"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./preload": "./src/preload.ts"
+  },
+  "dependencies": {
+    "commander": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "oxfmt": "^0.76.0",
+    "oxlint": "^1.91.0",
+    "ts-unused": "^3.8.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "bun": ">=1.4.0"
+  }
+}

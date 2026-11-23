@@ -34,8 +34,8 @@
     "@types/bun": "^1.4.4",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0",
-    "ts-unused": "^3.8.0",
-    "typescript": "^7.0.2"
+    "ts-unused": "5.0.2",
+    "typescript": "7.1.0-beta"
   },
   "engines": {
     "bun": ">=1.4.0"

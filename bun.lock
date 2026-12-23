@@ -11,7 +11,7 @@
         "@types/bun": "^1.4.4",
         "oxfmt": "^0.76.0",
         "oxlint": "^1.91.0",
-        "ts-unused": "5.0.2",
+        "ts-unused": "github:alexgorbatchev/ts-unused#014dbdaab477317559db126babf891a22e75daaf",
         "typescript": "7.1.0-beta",
       },
     },
@@ -167,7 +167,7 @@
 
     "tinypool": ["tinypool@2.2.0", "", {}, "sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ=="],
 
-    "ts-unused": ["ts-unused@5.0.2", "", { "dependencies": { "typescript": "7.1.0-beta", "yargs": "18.2.0" }, "bin": { "ts-unused": "dist/cli.js" } }, "sha512-WAsSWr4FRBWb+cvUsFfEZ+ccZdFWUy3AN/O4o3vf0T29qU7kC69p6mAKPvL/Ju2UEohFpzyoai5q9OJ+0Uu59w=="],
+    "ts-unused": ["ts-unused@github:alexgorbatchev/ts-unused#014dbda", { "dependencies": { "typescript": "7.1.0-beta", "yargs": "18.2.0" }, "bin": { "ts-unused": "dist/cli.js" } }, "alexgorbatchev-ts-unused-014dbda", "sha512-Z8jaVCMh7uX1MsD9BEAwmIBKNV+IwjxWNpdwqerRe6ftKrSRxWNzVaJl4aUHaEw8rzQvma4HJvpYlIZPru3m+A=="],
 
     "typescript": ["typescript@7.1.0-beta", "", { "optionalDependencies": { "@typescript/typescript-aix-ppc64": "7.1.0-beta", "@typescript/typescript-android-arm64": "7.1.0-beta", "@typescript/typescript-darwin-arm64": "7.1.0-beta", "@typescript/typescript-darwin-x64": "7.1.0-beta", "@typescript/typescript-freebsd-arm64": "7.1.0-beta", "@typescript/typescript-freebsd-x64": "7.1.0-beta", "@typescript/typescript-linux-arm": "7.1.0-beta", "@typescript/typescript-linux-arm64": "7.1.0-beta", "@typescript/typescript-linux-loong64": "7.1.0-beta", "@typescript/typescript-linux-mips64el": "7.1.0-beta", "@typescript/typescript-linux-ppc64": "7.1.0-beta", "@typescript/typescript-linux-riscv64": "7.1.0-beta", "@typescript/typescript-linux-s390x": "7.1.0-beta", "@typescript/typescript-linux-x64": "7.1.0-beta", "@typescript/typescript-netbsd-arm64": "7.1.0-beta", "@typescript/typescript-netbsd-x64": "7.1.0-beta", "@typescript/typescript-openbsd-arm64": "7.1.0-beta", "@typescript/typescript-openbsd-x64": "7.1.0-beta", "@typescript/typescript-sunos-x64": "7.1.0-beta", "@typescript/typescript-win32-arm64": "7.1.0-beta", "@typescript/typescript-win32-x64": "7.1.0-beta" }, "bin": { "tsc": "bin/tsc" } }, "sha512-cjWjZAJDsmZzsNC5GwHNlW0YPM65jZa5oR0KyQcYX3KSVIfTvtBq//vewISyatKk4OLi5grZjHhIVE9fdrw1UQ=="],
 

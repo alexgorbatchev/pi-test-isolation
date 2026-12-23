@@ -29,10 +29,10 @@
 
 # Installation
 
-Install the GitHub package pinned to its version tag:
+Install the GitHub package pinned to a commit (this one is version 1.0.0):
 
 ```sh
-bun add --dev github:alexgorbatchev/pi-test-isolation#v1.0.0
+bun add --dev github:alexgorbatchev/pi-test-isolation#21c151fce1a58da85ecdb1aafc87e14cdc672cb1
 ```
 
 The package is distributed from GitHub and is never published to npm. Its runtime dependencies are installed by Bun from their configured registry.

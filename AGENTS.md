@@ -36,7 +36,7 @@ Bun package providing isolated home/cache environments and process lifecycle sup
 
 ## Distribution and boundaries
 
-- Distribute this package through GitHub tags or commit pins. Keep `private: true`; never publish it to npm.
-- Publish required GitHub tags after checks pass under the workspace's standing publication authorization. Consumer dependencies must pin a tag or commit.
+- Distribute this package through GitHub commit pins. Keep `private: true`; never publish it to npm.
+- Publish required GitHub tags after checks pass under the workspace's standing publication authorization. Consumer dependencies must pin a full commit SHA.
 - Never delete other sessions' scratch or alter personal Pi/npm configuration during verification.
 - Persist only standing project instructions here, updating the applicable rule in place. Keep task history, progress, and handoffs outside `AGENTS.md`.

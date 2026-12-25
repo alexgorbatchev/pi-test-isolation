@@ -63,9 +63,22 @@ test("unexpected termination errors are not mistaken for absence", async () => {
   await expect(createProcessGroupStopper(42, 100, groupSystem(signal))()).rejects.toMatchObject({ code: "EPERM" });
 });
 
+test("cleanup retries transient permission errors until the group reports absence", async () => {
+  const signal = mock<IGroupSystem["signal"]>(missingGroup)
+    .mockImplementationOnce(() => {})
+    .mockImplementationOnce(deniedSignal);
+  await createProcessGroupStopper(42, 100, groupSystem(signal))();
+  expect(signal.mock.calls).toEqual([
+    [42, "SIGTERM"],
+    [42, 0],
+    [42, 0],
+  ]);
+});
+
 test("unexpected probe errors are not mistaken for absence", async () => {
   const signal = mock<IGroupSystem["signal"]>(() => {})
     .mockImplementationOnce(() => {})
+    .mockImplementationOnce(deniedSignal)
     .mockImplementationOnce(deniedSignal);
   await expect(createProcessGroupStopper(42, 100, groupSystem(signal))()).rejects.toMatchObject({ code: "EPERM" });
 });

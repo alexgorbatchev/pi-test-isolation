@@ -10,7 +10,7 @@ Bun package providing isolated home/cache environments and process lifecycle sup
 
 ## Commands
 
-- Setup: `just setup` (Bun 1.4.0+, just, Linux or macOS).
+- Setup: `just setup` (Bun 1.5.0+, just, Linux or macOS).
 - Full verification: `just check`.
 - Behavioral tests: `just test`; focused tests: `just test src/__tests__/runIsolated.test.ts`.
 - Format: `just fmt`; read-only formatting: `just fmt-check`.

@@ -13,18 +13,18 @@ run-ai *args:
     AGENT=1 bun --no-env-file src/cli.ts {{ args }}
 
 fmt:
-    bun run oxfmt
+    bun fmt --no-script
     just --fmt
 
 fmt-check:
-    bun run oxfmt --check
+    bun fmt --no-script --check
     just --fmt --check
 
 lint:
-    bun run oxlint --deny-warnings
+    bun lint --no-script --deny-warnings
 
 typecheck:
-    bun run tsc --noEmit
+    bun check --no-script
 
 unused:
     bun run --bun ts-unused check tsconfig.json
